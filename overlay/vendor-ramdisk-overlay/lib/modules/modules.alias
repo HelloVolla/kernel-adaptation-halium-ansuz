@@ -1323,6 +1323,8 @@ alias of:N*T*Cjdi,nt36672e,vdo,144hz panel_alpha_jdi_nt36672e_vdo_144hz
 alias of:N*T*Cjdi,nt36672e,vdo,144hzC* panel_alpha_jdi_nt36672e_vdo_144hz
 alias of:N*T*Cmediatek,mt6878-mmqos mmqos_mt6878
 alias of:N*T*Cmediatek,mt6878-mmqosC* mmqos_mt6878
+alias of:N*T*Cmediatek,pogo-usb mtk_pogo_usb
+alias of:N*T*Cmediatek,pogo-usbC* mtk_pogo_usb
 alias of:N*T*Cmediatek,charger,pe45 mtk_pep45
 alias of:N*T*Cmediatek,charger,pe45C* mtk_pep45
 alias platform:mt6363-regulator mt6363_regulator
