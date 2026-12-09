@@ -62,6 +62,6 @@
 %define deviceinfo_bootimg_include_recovery true
 
 Version:        6.1.145
-Release:        1
+Release:        2
 
 %include kernel-adaptation-simplified/kernel-adaptation-simplified.inc
