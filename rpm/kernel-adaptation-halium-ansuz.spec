@@ -37,6 +37,8 @@
 
 %define build_vendor_boot 1
 
+%define bootimg_name boot.img
+
 # Build and pick-up the following devicetrees
 ##define devicetrees
 
@@ -62,6 +64,6 @@
 %define deviceinfo_bootimg_include_recovery true
 
 Version:        6.1.145
-Release:        2
+Release:        3
 
 %include kernel-adaptation-simplified/kernel-adaptation-simplified.inc
